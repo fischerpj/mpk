@@ -1,0 +1,13 @@
+name: mpkd
+title: mpkd
+username: epofin07
+account: epofin07
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15869865
+bundleId: 11087461
+url: https://epofin07.shinyapps.io/mpkd/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: .Rbuildignore|DESCRIPTION|man/kdf_.Rd|R/data_code.R

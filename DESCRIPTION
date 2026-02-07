@@ -1,0 +1,17 @@
+Package: fmap
+Title: MPL Cadastre GeoJSON platform
+Version: 0.0.0.9001
+Authors@R: 
+    person("Pierre", "Fischer", , "fischer.pj@gmail.com", role = c("aut", "cre"))
+Description: What the package does (one paragraph).
+License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
+    license
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    bslib,
+    dplyr,
+    leaflet,
+    sf,
+    shiny
